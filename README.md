@@ -20,6 +20,7 @@ Ask me anything <a href="mailto:shivanshulovescoding@gmail.com"><b>here</b></a><
 
 <div align="center">
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Clever-Shivanshu&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="Clever-Shivanshu's GitHub Stats">
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Clever-Shivanshu&layout=pie&langs_count=20&theme=omni)](https://github-stats-extended.vercel.app/api/top-langs?username=Clever-Shivanshu&layout=pie&langs_count=20&theme=omni)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Clever-Shivanshu&rank_icon=github&custom_title=Github%20Activity&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=Clever-Shivanshu&rank_icon=github&custom_title=Github%20Activity&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
 </div>
