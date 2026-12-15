@@ -3,7 +3,7 @@
 
   <p>
     You have finally discovered my GitHub profile. <br>
-    I'm <b>Shivanshu Bhashkar</b> — a Full-Stack &amp; Mobile Engineer building with the MERN stack, Next.js, AI, and native Android.<br>
+    I'm <b>Shivanshu Bhashkar</b> — a Full-Stack &amp; Mobile and Website Dev building with the MERN stack, Next.js, AI, and native Android.<br>
     Please feel free to raise issues and submit PRs if you think something could be better.<br>
     Ask me anything <a href="mailto:shivanshulovescoding@gmail.com"><b>here</b></a>.
   </p>
