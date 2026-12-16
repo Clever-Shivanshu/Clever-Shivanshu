@@ -34,17 +34,7 @@
   </p>
 </div>
 
----
-
-<div align="center">
-  <h3>🚀 Featured Project</h3>
-  <p>
-    <a href="https://github.com/Clever-Shivanshu/throw"><b>THROW</b></a> — End-to-end encrypted P2P file sharing for Android (Offline Nearby Connections, WebRTC Anywhere, and Air Gesture sharing).
-  </p>
-</div>
-
----
-
+--
 <div align="center">
   <h3>📊 GitHub Stats</h3>
 
